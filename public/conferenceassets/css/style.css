@@ -1,0 +1,959 @@
+body {
+    font-family: robot, lato !important;
+    font-size: large;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    height: 43px;
+}
+
+.navbar-brand {
+    font-size: 27px;
+    padding-left: 10px;
+    font-family: 'Lato';
+}
+
+.nav-item a {
+    color: gray !important;
+    font-size: 16px;
+    padding: 0 10px;
+    font-weight: 600;
+}
+
+.display-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    position: relative;
+}
+
+li.nav-item {
+    padding: 0 10px;
+}
+
+.signin-image {
+    height: 390px;
+    border: 25px solid white;
+    border-radius: 5px;
+    box-shadow: 1px 1px 5px grey;
+}
+
+textarea:focus,
+input:focus {
+    outline: none !important;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.jumbotron {
+    background-color: white;
+}
+
+/*.......... index page........... */
+.home-wrap {
+    background-color: rgb(31, 30, 30);
+}
+
+.g-top {
+    height: 89vh;
+    position: relative;
+}
+
+.video-wrap {
+    height: 600px;
+    /* max-width: 1150px; */
+}
+
+/* .video-wrap>* {
+    flex: 1 1 250px;
+    border: 1px solid white;
+} */
+
+.g-top-left {
+    position: absolute;
+    right: 0;
+    width: 50px !important;
+    height: 3rem;
+    top: 0;
+    border-bottom-left-radius: 10px;
+}
+
+.top-left-participant-wrap {
+    position: relative;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+    padding: 5px;
+}
+
+.cursor-pointer:hover {
+    cursor: pointer;
+    padding: 5px;
+    background-color: rgb(226, 225, 225);
+    border-radius: 5px;
+}
+
+.top-left-participant-count {
+    position: absolute;
+    top: -2px;
+    right: -3px;
+    font-size: 15px;
+}
+
+.g-bottom {
+    /* margin: 0 -10px !important; */
+    padding: 0 20px;
+    box-shadow: 0 0 5px black;
+    z-index: 2;
+}
+
+.bottom-left {
+    position: relative;
+    padding: 5px;
+}
+
+.action-icon-style {
+    font-size: 8px !important;
+    height: 40px !important;
+    width: 40px;
+    border: 1px solid lightgray;
+    border-radius: 50%;
+}
+
+.action-icon-style span.material-icons {
+    /* font-size: 18px; */
+}
+
+.call-wrap {
+    width: 100%;
+    height: 100%;
+}
+
+.end-call-wrap {
+    -ms-transform: rotate(135deg);
+    transform: rotate(135deg);
+}
+
+.top-remote-video-show-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    background-image: url(../images/bg.png) !important;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+video {
+    border: 1px solid gray;
+    width: 100%;
+}
+
+.active {
+    background-color: #00808047;
+    border-radius: 5px;
+}
+
+.top-box {
+    background-color: rgb(14 6 6);
+    position: fixed;
+    width: 30%;
+    height: 30%;
+    top: 20.5%;
+    left: 35.5%;
+    display: block;
+    box-shadow: 0 0 5px white;
+    border-radius: 10px;
+    z-index: 999;
+    columns: white;
+    border: 2px solid white;
+}
+
+.bottom-left {
+    position: relative;
+    padding: 5px;
+}
+
+.g-details {
+    position: absolute;
+    width: 30vw;
+    background-color: white;
+    margin-top: -135px;
+    counter-reset: black;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.g-details-heading-show {
+    font-size: 14px;
+    padding-left: 10px;
+}
+
+.recording-show {
+    position: absolute;
+    margin-bottom: 132px;
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+.g_translate {
+    cursor: pointer;
+    width: auto;
+    height: 20px;
+    margin-left: 10px;
+    opacity: 0;
+}
+
+.chat-message-show div:hover .g_translate {
+    opacity: 1;
+}
+
+
+
+#timer {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #ff5132;
+}
+
+.punch-viewer-navbar-logo {
+    display: none !important;
+}
+
+#locaVideoPlayer {
+    height: 100%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+
+#me {
+    position: relative;
+    width: 100%;
+    border: 2px solid #fff;
+}
+
+
+.centering_text {
+    font-size: 0.8rem;
+    font-weight: 600;
+    background: #fff;
+    color: #333;
+    padding: 5px;
+    text-align: center;
+    position: absolute;
+    bottom: 0%;
+    left: 0%;
+    z-index: 1;
+}
+
+/* .powerpointSlides {
+    width: 700px;
+} */
+
+#otherTemplate {
+    position: relative;
+    border: 2px solid #fff;
+}
+
+/* .other,
+.othersVideo {
+    width: 100% !important;
+    position: relative;
+    border: none;
+} */
+
+.othersVideo {
+    height: 100%;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    z-index: 1;
+}
+
+.other_person_name {
+    font-size: 0.85rem;
+    font-weight: 600;
+    background: #fff;
+    color: #333;
+    padding: 5px 10px;
+    text-align: center;
+    position: absolute;
+    bottom: 0%;
+    right: 0%;
+    z-index: 1;
+}
+
+.g-bottom {
+    position: absolute;
+    bottom: 0%;
+    width: 100%;
+    z-index: 99999;
+}
+
+.video-wrap {
+    height: auto;
+    overflow: hidden;
+}
+
+
+
+.draggable {
+    position: absolute;
+    cursor: move;
+    user-select: none;
+}
+
+
+.pptxDocShow {
+    position: relative;
+    width: 100%;
+    height: auto;
+    border: 1px solid #ccc;
+    background: #eee;
+    margin: 0px;
+}
+
+.pptxIframe {
+    height: 100%;
+}
+
+
+.pptxIframe iframe {
+    width: 100%;
+    height: 100%;
+}
+
+
+/* pptx presentation  */
+.toggle_pptx {
+    font-size: 2rem !important;
+    background-color: transparent !important;
+    padding: 0px !important;
+    width: unset !important;
+    position: absolute;
+    top: 0rem;
+    left: 1rem;
+}
+
+.presentation {
+    width: 100%;
+    height: 550px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f052;
+    overflow: hidden;
+    position: relative;
+    margin: 0px auto;
+}
+
+
+
+
+.slide canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+    cursor: pointer;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.flexing_items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 800px;
+    margin: 0px auto;
+    margin-top: 2rem;
+    padding: 20px;
+    border: 2px solid rgb(31, 30, 30);
+    border-radius: 15px 15px 0 0;
+    background-color: rgb(31, 30, 30);
+    color: #fff;
+}
+
+.color_btn {
+    cursor: pointer;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+}
+
+.focused_btn {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.controls {
+    background: #fff;
+    position: relative;
+    z-index: 1;
+    top: -1rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 1rem;
+}
+
+
+
+
+.centering_texts {
+    max-width: 843px;
+    margin: 0px auto;
+    padding-bottom: 20px;
+    text-align: center;
+    background-color: rgb(31, 30, 30);
+    border-radius: 0 0 15px 15px;
+    color: #fff;
+    margin-bottom: 5rem;
+}
+
+#textInput {
+    padding: 10px;
+    width: 200px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+.adding_text {
+    display: inline-block;
+    background-color: #333;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.next_prev_slides {
+    display: flex;
+    justify-content: space-between;
+    margin: 0px auto;
+}
+
+.next_prev_slides button {
+    padding: 0;
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+    font-size: 1.5rem;
+    width: 1.5rem;
+}
+
+.d-none {
+    display: none !important;
+}
+
+#addTextButton {
+    background: #333;
+    color: #fff;
+    border: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    width: 85px;
+    cursor: pointer;
+}
+
+.draggable.resizable {
+    z-index: 1;
+    position: relative;
+    width: fit-content;
+}
+
+.color_activated {
+    border-radius: 50% !important;
+    border: 2px solid #fff;
+}
+
+.seven_colors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-gap: 3px;
+    flex-wrap: wrap;
+    max-width: 60px;
+}
+
+#boldButton {
+    width: 30px;
+    height: 30px;
+    padding: 0px;
+    border-radius: 50%;
+    font-weight: 600;
+}
+
+#EraseButton {
+    background: #333;
+    border-radius: 50%;
+    width: 1.5rem;
+    height: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.slides_of {
+    font-weight: 600;
+    text-align: center;
+    font-size: 1.25rem;
+    margin-top: 2rem;
+}
+
+.pptx_slide_work {
+    margin: 0px auto;
+    position: fixed;
+    z-index: 999;
+    width: 100%;
+    bottom: 2rem;
+    left: 2rem;
+    max-width: 800px;
+    border: 2px solid #ff8000;
+    height: 700px;
+    background: #1f1e1e;
+    border-radius: 15px;
+}
+
+
+.all_slides {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    position: absolute;
+    height: 100%;
+    left: 0;
+    top: 0;
+    width: 100%;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    position: absolute;
+    color: #333;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0;
+    /* max-height: 490px; */
+    bottom: 0rem;
+}
+
+.slide_number {
+    color: #333;
+}
+
+.slide.activeslide {
+    z-index: 1;
+    opacity: 1;
+}
+
+.prev_next {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-gap: 1rem;
+}
+
+.prev_next_btns {
+    display: flex;
+    background: #333;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    font-size: 1rem;
+    color: #fff;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.disabled {
+    z-index: -1;
+    background: #ddd;
+}
+
+.pen_control {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    grid-gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.eraser_btn {
+    background: #333;
+    color: #fff;
+    padding: 1px 5px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.eraser_btn.focused_btn {
+    width: 1.75rem;
+    height: 1.75rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: tomato;
+}
+
+#divUsers {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+
+
+.show_slides {
+    border-radius: 50%;
+    height: 3rem;
+    width: 3rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: all 0.3s;
+}
+
+.show_slides:hover {
+    background: #ddd;
+}
+
+.show_slides i {
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.user_section_layout {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-gap: 1rem;
+    margin: 1rem;
+}
+
+.grid_layout {
+    max-width: 250px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    justify-content: center;
+    align-items: stretch;
+    height: calc(100vh - 100px);
+}
+
+/* .grid_layout #locaVideoPlayer,
+.grid_layout .othersVideo,
+.grid_layout .display-center,
+.grid_layout #me {
+    height: 100%;
+} */
+
+#meetingContainer {
+    width: 100%;
+    height: 100%;
+}
+
+.powerpointSlides {
+    height: calc(100% - 110px);
+    position: relative;
+}
+
+
+.call_user_image {
+    border: 1px solid gray;
+    width: 100%;
+    position: absolute;
+}
+
+/* .center_video {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.call_user_image,
+#locaVideoPlayer,
+.othersVideo {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+ */
+
+#me,
+.display-center {
+    height: 100%;
+}
+
+.conference_user_img {
+    width: 100%;
+    height: 100%;
+}
+
+.grid_layout .conference_user_img {
+    height: auto;
+}
+
+
+#locaVideoPlayer {
+    object-fit: contain;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 800px) {
+    .flexing_items {
+        display: grid;
+    }
+
+    #locaVideoPlayer {
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-color: #000;
+        max-height: 170px;
+    }
+
+    #otherTemplate {
+        position: relative;
+        height: 500px;
+    }
+
+    #me .display-center {
+        justify-content: start;
+    }
+
+    .pptxDocShow {
+        position: absolute;
+        width: auto;
+        height: auto;
+        border: 1px solid #ccc;
+        background: #eee;
+        margin: 0px;
+        bottom: 0rem;
+        left: 0;
+        z-index: 99999;
+        height: calc(100vh - 150px);
+        width: 100%;
+    }
+
+    .controls {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 10px;
+        margin-right: 0;
+        width: 100%;
+        margin-bottom: 1rem;
+        align-items: center;
+    }
+
+    .centering_text {
+        font-size: 0.8rem;
+        font-weight: 600;
+        background: #fff;
+        color: #333;
+        padding: 5px;
+        text-align: center;
+        position: absolute;
+        display: inline-block;
+    }
+
+    .presentation {
+        height: 450px;
+    }
+
+    .seven_colors {
+        grid-gap: 5px;
+        max-width: unset;
+    }
+
+    .video-wrap>* {
+        flex: unset;
+        border: 1px solid white;
+    }
+
+    .draggable {
+        position: relative;
+        cursor: unset;
+    }
+
+    .display-center {
+        width: 100%;
+    }
+
+    .draggable {
+        position: relative;
+        cursor: unset;
+        left: 0;
+        bottom: 0;
+        width: 100%;
+        border: 1px solid #fff;
+    }
+
+    video {
+        border: none;
+    }
+
+    #ScreenShareOnOf div {
+        display: none;
+    }
+
+    .othersVideo {
+        height: auto;
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .powerpointSlides {
+        width: unset;
+    }
+
+
+    .in-call-chat-wrap.mr-3.ml-3.pl-3.pr-3 {
+        width: 300px;
+    }
+
+    .meeting-heading-cross.display-center.cursor-pointer {
+        width: unset;
+    }
+
+    #btnsend {
+        width: unset;
+    }
+
+    .g-right-details-wrap.bg-light.text-secondary.h-100 {
+        z-index: 99999 !important;
+    }
+
+    .g_translate {
+        opacity: 1;
+    }
+
+    .chat-message-sent.d-flex.justify-content-between.align-items-center {
+        border: 2px solid #333;
+        padding: 5px 15px;
+    }
+
+
+    #divUsers {
+        height: 100%;
+    }
+
+    .user_section_layout {
+        display: grid;
+        padding: 0px;
+        justify-content: unset;
+        padding: 1rem;
+        grid-gap: 1rem;
+        border: none;
+    }
+
+
+    #otherTemplate,
+    #me {
+        height: 100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        width: 100%;
+        border: 2px solid #fff;
+    }
+
+    .display-center {
+        width: 100%;
+        height: 100%;
+    }
+
+    #locaVideoPlayer {
+        height: 100%;
+        /*! max-height: 100%; */
+    }
+
+    .othersVideo {
+        /* height: 100%; */
+    }
+
+    .action-icon-style {
+        border: none;
+    }
+
+
+    #ScreenShareOnOf {
+        display: none !important;
+    }
+
+    .option-wrap.cursor-pointer.display-center {
+        display: none;
+    }
+
+    .g-bottom {
+        overflow: hidden;
+    }
+
+    .conference_user_img {
+        height: auto;
+    }
+
+
+
+
+
+
+
+
+    /*  */
+}

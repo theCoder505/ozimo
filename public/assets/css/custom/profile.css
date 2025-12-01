@@ -1,0 +1,419 @@
+.sign-bg-1 {
+    position: absolute;
+    right: -23%;
+    top: -80px;
+    max-height: 100vh;
+    z-index: -1;
+}
+
+.sign-bg-2 {
+    position: absolute;
+    left: -18%;
+    top: -80px;
+    max-height: 100vh;
+    z-index: -1;
+}
+
+.sign-bg-3 {
+    position: absolute;
+    right: -20px;
+    top: 749px;
+    height: 900px;
+    z-index: -1;
+}
+
+
+.bublic-profile {
+    padding: 13px 25px 22px;
+}
+
+.bublic-profile .status {
+    padding: 6px 13px;
+    font-size: 13px;
+    color: var(--kt-white);
+    border-radius: 6px;
+    position: absolute;
+    right: 12px;
+    top: 15px;
+}
+
+.call-history {
+    padding: 13px 25px 22px;
+}
+
+.call-history .title {
+    font-size: 18px;
+    color: var(--kt-dark);
+    font-weight: bold;
+}
+
+.bublic-profile .social {
+    position: absolute;
+    left: 12px;
+    top: 15px;
+    display: flex;
+    gap: 8px;
+}
+
+.bublic-profile .social i {
+    font-size: 30px;
+}
+
+.bi-messenger {
+    color: #0095E8;
+}
+
+.button {
+    height: 44px;
+    background: var(--kt-text-gray-200);
+    color: var(--kt-text-gray-600);
+    border-radius: 5px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 7px 17px !important;
+    gap: 9px;
+    font-weight: 500 !important;
+    margin-top: 17px;
+}
+
+.button i {
+    font-size: 23px;
+}
+
+.profile-img {
+    width: 310px;
+    position: relative;
+    margin: 20px 20px 10px;
+    height: 310px;
+}
+
+.profile-img .profile_image {
+    width: 100%;
+    height: 100%;
+}
+
+.qualification_btn {
+    width: 40px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 7px;
+    text-align: center;
+}
+
+.qualification_btn i {
+    padding-right: 0px !important;
+}
+
+.video_overlay {
+    width: 100%;
+    height: 100%;
+    background: #e2552d8c;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: 1;
+}
+
+
+.input_editing {
+    color: var(--kt-text-primary);
+    display: flex;
+    align-items: center;
+    grid-gap: 5px;
+}
+
+.qualification_input {
+    border: none;
+    display: block;
+    outline: none;
+}
+
+.profile_date_input {
+    width: 40px;
+    border: none;
+    outline: none;
+}
+
+.profile-img .flag {
+    position: absolute;
+    top: 20px;
+    left: 14px;
+    height: 45px;
+}
+
+.upload-image {
+    height: 60px;
+    width: 60px;
+    background-color: rgba(29, 231, 172, 0.69);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 6px;
+    right: 0px;
+    cursor: pointer;
+}
+
+.upload-image i {
+    font-size: 40px;
+}
+
+@media (max-width: 763px) {
+    .upload-image {
+        bottom: 10%;
+        right: 10%;
+        height: 77px;
+        width: 77px;
+    }
+
+    .upload-image i {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 411px) {
+    .upload-image {
+        height: 50px;
+        width: 50px;
+        bottom: 6px;
+        right: 0px;
+    }
+
+    .upload-image i {
+        font-size: 35px;
+    }
+}
+
+
+.tutor-card {
+    width: 356px;
+    padding: 15px 17px 18px;
+    background: var(--kt-white);
+    box-shadow: 0px 2px 13px 0px rgba(0, 0, 0, 0.11);
+    border-radius: 10px;
+}
+
+.tutor-card h3 {
+    font-size: 18px;
+}
+
+.tutor-card h4 {
+    font-size: 16px;
+}
+
+.tutor-card h5 {
+    font-size: 15px;
+}
+
+.tutor-card .shadow {
+    filter: drop-shadow(0px 8px 18px rgba(0, 0, 0, 0.27));
+    ;
+}
+
+.tutor-card .status {
+    bottom: 22px;
+    right: 15px;
+}
+
+.start-learning {
+    padding: 25px 27px 0;
+    background: var(--kt-primary-gradient);
+    box-shadow: 0px 0px 30px 0px rgba(56, 71, 109, 0.09);
+    border-radius: 10px;
+    position: relative;
+}
+
+.start-learning .ring {
+    position: absolute;
+    top: -30px;
+    right: 0;
+}
+
+.start-learning .circle {
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+}
+
+/* schedule-lesson-card */
+.schedule-lesson-card {
+    padding: 22px 25px;
+}
+
+.schedule-lesson-card h4 {
+    font-size: 18px;
+}
+
+.schedule-lesson-card h5 {
+    font-size: 16px;
+}
+
+.slick-dots li {
+    width: 10px;
+    height: 10px;
+}
+
+.slick-dots li button:before {
+    font-size: 10px !important;
+}
+
+.slick-dots li.slick-active button:before {
+    color: var(--kt-primary) !important;
+}
+
+/* ********************** */
+.lesson-calender {
+    padding: 20px 25px;
+    position: relative;
+}
+
+#schedule-lesson-calender {
+    position: relative;
+    text-align: center;
+}
+
+#month-year {
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--kt-text-gray-800);
+    text-align: center;
+}
+
+#schedule-lesson-calender button {
+    position: absolute;
+    background: none;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#schedule-lesson-calender button i {
+    color: var(--kt-text-gray-800);
+    font-size: 20px;
+}
+
+#schedule-lesson-calender button:nth-child(1) {
+    top: 12px;
+    left: 0;
+}
+
+#schedule-lesson-calender button:nth-child(2) {
+    top: 12px;
+    right: 0;
+}
+
+#schedule-lesson-calender table {
+    /* margin-top: 10px; */
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#schedule-lesson-calender table thead th {
+    font-weight: 900;
+    color: var(--kt-text-gray-900);
+}
+
+#schedule-lesson-calender table tbody td {
+    color: var(--kt-text-gray-900);
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+#schedule-lesson-calender table thead th:nth-child(1),
+#schedule-lesson-calender table tbody td:nth-child(1) {
+    color: var(--kt-danger);
+}
+
+#schedule-lesson-calender table tbody td:nth-child(1) {
+    cursor: not-allowed;
+}
+
+#schedule-lesson-calender table th,
+#schedule-lesson-calender table td {
+    padding: 10px;
+}
+
+.event-container {
+    display: none;
+}
+
+.event-container.active {
+    display: block;
+}
+
+.event {
+    margin-bottom: 5px;
+}
+
+#schedule-lesson-calender table .disabled {
+    color: var(--kt-text-gray-400);
+    /* You can customize the disabled appearance */
+    cursor: not-allowed;
+}
+
+.group-lesson .group {
+    display: none;
+}
+
+/* ************************* courses image ********************** */
+.courses-main-img {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.courses-img {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.courses-img img,
+.courses-main-img img {
+    object-fit: fill;
+    width: 100%;
+}
+
+.courses-card {
+    width: 356px;
+    background: var(--kt-white);
+    box-shadow: 0px 2px 13px 0px rgba(0, 0, 0, 0.11);
+    border-radius: 10px;
+    overflow: hidden;
+    height: auto;
+}
+
+.slick-prev:before,
+.slick-next:before {
+    color: var(--kt-text-gray-500) !important;
+    font-size: 25px !important;
+}
+
+.slick-prev {
+    left: -45px !important;
+}
+
+.slick-next {
+    right: -35px !important;
+}
+
+.public-footer {
+    display: none !important;
+}
+
+.public-profile .public-footer {
+    display: flex !important;
+}
+
+.public-profile .private-footer {
+    display: none !important;
+}
